@@ -1,0 +1,83 @@
+{
+  "intents": [
+    {
+      "id": "course_inquiry",
+      "description": "Questions about specific courses, fees, duration, content, enrollment.",
+      "escalate": false
+    },
+    {
+      "id": "training_inquiry",
+      "description": "Questions about training programs.",
+      "escalate": false
+    },
+    {
+      "id": "internship_inquiry",
+      "description": "General questions about internships, eligibility, how to apply, duration.",
+      "escalate": false
+    },
+    {
+      "id": "workshop_inquiry",
+      "description": "Questions about workshops.",
+      "escalate": false
+    },
+    {
+      "id": "certificate_query",
+      "description": "Questions about downloading/accessing a certificate or a certificate not showing/incorrect.",
+      "escalate": "conditional",
+      "escalate_when": ["not showing after 48h", "incorrect details", "correction requested"]
+    },
+    {
+      "id": "certificate_verification",
+      "description": "Questions about how to verify a certificate or the verification page.",
+      "escalate": false
+    },
+    {
+      "id": "offer_letter_query",
+      "description": "Questions about finding, downloading, or correcting an offer letter.",
+      "escalate": "conditional",
+      "escalate_when": ["not received past window", "incorrect name/details", "correction requested"]
+    },
+    {
+      "id": "enrollment_query",
+      "description": "Questions about how to enroll or access after payment.",
+      "escalate": "conditional",
+      "escalate_when": ["paid but no access"]
+    },
+    {
+      "id": "payment_query",
+      "description": "Payment, refund, or billing issues.",
+      "escalate": true
+    },
+    {
+      "id": "website_navigation",
+      "description": "Student is asking where to find something on the website.",
+      "escalate": false
+    },
+    {
+      "id": "technical_support",
+      "description": "Technical/website bugs the bot can't fix directly.",
+      "escalate": true
+    },
+    {
+      "id": "human_support",
+      "description": "Explicit request to talk to a human / support team.",
+      "escalate": true
+    },
+    {
+      "id": "general_query",
+      "description": "General greetings or questions answerable from FAQs / small talk.",
+      "escalate": false
+    },
+    {
+      "id": "unknown",
+      "description": "Query the bot cannot confidently classify or answer from the knowledge base.",
+      "escalate": true
+    }
+  ],
+  "escalation_triggers": [
+    "payment", "refund", "unauthorized", "double charged", "money deducted",
+    "wrong name", "incorrect name", "not received", "not showing", "missing",
+    "correction", "dispute", "human", "agent", "representative", "talk to someone",
+    "not working", "error", "bug", "glitch", "account issue", "hacked", "fraud"
+  ]
+}

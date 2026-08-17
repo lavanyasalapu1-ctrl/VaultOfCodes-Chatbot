@@ -1,0 +1,211 @@
+{
+  "_note": "REAL DATA — sourced from vaultofcodes.in (Aug 2026). Fields marked 'UNVERIFIED' below are best-effort placeholders because vaultofcodes.in does not expose a separate public page for that item (internship application, certificate verification, offer letters, and enrollment/access all happen inside their Classplus-powered app after login, not as standalone URLs). Re-check prices periodically — course discounts on their site are time-limited.",
+
+  "organization": {
+    "name": "VaultofCodes",
+    "whatsapp_number": "+91-94553-45519",
+    "whatsapp_link": "https://wa.me/919455345519",
+    "support_email": "vaultofcodes@gmail.com"
+  },
+
+  "website_pages": {
+    "home": "https://www.vaultofcodes.in",
+    "all_courses": "https://www.vaultofcodes.in/courses",
+    "free_courses": "https://www.vaultofcodes.in/freetest",
+    "training_programs": "https://www.vaultofcodes.in/courses",
+    "internships": "https://www.vaultofcodes.in/courses",
+    "internship_application": "https://web.classplusapp.com/login?orgCode=xnigwq",
+    "workshops": "https://www.vaultofcodes.in/courses",
+    "certificates": "https://web.classplusapp.com/login?orgCode=xnigwq",
+    "certificate_verification": "https://wa.me/919455345519",
+    "offer_letters": "https://web.classplusapp.com/login?orgCode=xnigwq",
+    "student_dashboard": "https://web.classplusapp.com/login?orgCode=xnigwq",
+    "enrollment": "https://www.vaultofcodes.in/courses",
+    "faq": "https://www.vaultofcodes.in",
+    "contact": "https://wa.me/919455345519",
+    "about_us": "https://www.vaultofcodes.in/about-us",
+    "testimonials": "https://www.vaultofcodes.in/testimonials"
+  },
+
+  "courses": [
+    {
+      "id": "chetna-ai-prompt-engineering",
+      "name": "चेतना Batch — AI & Prompt Engineering",
+      "category": "AI / Prompt Engineering",
+      "duration": "Self-paced, multiple validity options",
+      "mode": "Recorded, with free content and tests included",
+      "fee": "₹300 (MRP ₹999, 69% off)",
+      "certificate": true,
+      "summary": "AI and Prompt Engineering batch with recorded lessons, free content, and practice tests.",
+      "page": "https://www.vaultofcodes.in/courses"
+    },
+    {
+      "id": "prahar-ethical-hacking",
+      "name": "प्रहार Batch — Ethical Hacking",
+      "category": "Cybersecurity",
+      "duration": "Self-paced, multiple validity options",
+      "mode": "Recorded, with free content included",
+      "fee": "₹300 (MRP ₹999, 69% off)",
+      "certificate": true,
+      "summary": "Ethical hacking batch covering hands-on cybersecurity fundamentals, with free content included.",
+      "page": "https://www.vaultofcodes.in/courses"
+    },
+    {
+      "id": "sankalp-web-development",
+      "name": "संकल्प Batch — Web Development",
+      "category": "Web Development",
+      "duration": "Self-paced + live classes, multiple validity options",
+      "mode": "Recorded + live class, with free content and tests included",
+      "fee": "₹300 (MRP ₹999, 69% off)",
+      "certificate": true,
+      "summary": "Web development batch combining recorded material with live classes, free content, and tests.",
+      "page": "https://www.vaultofcodes.in/courses"
+    },
+    {
+      "id": "abhyas-python-programming",
+      "name": "अभ्यास Batch — Python Programming",
+      "category": "Programming",
+      "duration": "Self-paced, multiple validity options",
+      "mode": "Recorded, with free content and tests included",
+      "fee": "₹300 (MRP ₹999, 69% off)",
+      "certificate": true,
+      "summary": "Python programming batch with recorded lessons, free content, and practice tests.",
+      "page": "https://www.vaultofcodes.in/courses"
+    },
+    {
+      "id": "careerx-all-in-one",
+      "name": "CareerX: All-in-One Training/Prep 2025",
+      "category": "Career Prep",
+      "duration": "Multiple validity options",
+      "mode": "Recorded, with free content included",
+      "fee": "₹1,000 (MRP ₹4,000, 75% off)",
+      "certificate": true,
+      "summary": "All-in-one training and placement-prep bundle covering multiple tech and career-readiness topics.",
+      "page": "https://www.vaultofcodes.in/courses"
+    },
+    {
+      "id": "ethical-hacking-workshop-kit",
+      "name": "Ethical Hacking Workshop + Resource Kit",
+      "category": "Cybersecurity",
+      "duration": "Workshop + downloadable resource kit",
+      "mode": "Recorded videos and files, free content included",
+      "fee": "₹47 (MRP ₹99)",
+      "certificate": false,
+      "summary": "A low-cost workshop with a downloadable resource kit covering ethical hacking basics.",
+      "page": "https://www.vaultofcodes.in/courses"
+    }
+  ],
+
+  "certification_tests": [
+    { "name": "Prompt Engineering Certification Test", "fee": "₹99", "page": "https://www.vaultofcodes.in/courses" },
+    { "name": "Data Analytics Certification Test", "fee": "₹99", "page": "https://www.vaultofcodes.in/courses" },
+    { "name": "C & C++ Certification Test", "fee": "₹99", "page": "https://www.vaultofcodes.in/courses" },
+    { "name": "Ethical Hacking Certification Test", "fee": "₹99", "page": "https://www.vaultofcodes.in/courses" },
+    { "name": "Cybersecurity Certification Test", "fee": "₹99", "page": "https://www.vaultofcodes.in/courses" },
+    { "name": "DBMS-SQL/MySQL Certification Test", "fee": "₹99", "page": "https://www.vaultofcodes.in/courses" },
+    { "name": "Web Development Certification Test", "fee": "₹99", "page": "https://www.vaultofcodes.in/courses" },
+    { "name": "10-Minute Certification Test Bundle (7+ certificates)", "fee": "₹299", "page": "https://www.vaultofcodes.in/courses" }
+  ],
+
+  "training_programs": [
+    {
+      "id": "general-live-training",
+      "name": "Live Training Programs (Web Dev / Data Science / Programming / more)",
+      "duration": "Most programs run 6–15 hours total over about 1 month; each live class is 60–90 minutes.",
+      "mode": "Live, instructor-led sessions",
+      "fee": "Varies by program — see the courses page for current pricing",
+      "includes": "Live training, 2 certificates (Internship Completion Certificate + Training Completion Certificate), 50GB+ free study material, resume building & interview preparation",
+      "page": "https://www.vaultofcodes.in/courses"
+    }
+  ],
+
+  "workshops": [
+    {
+      "id": "ethical-hacking-workshop",
+      "name": "Ethical Hacking Workshop + Resource Kit",
+      "duration": "Self-paced workshop with resource kit",
+      "fee": "₹47 (MRP ₹99)",
+      "page": "https://www.vaultofcodes.in/courses"
+    }
+  ],
+
+  "internships": {
+    "overview": "VaultofCodes offers Training & Internship programs (e.g. Web Development, App Development, AI & Prompt Engineering) combining live classes with real project work, run through their app/web portal after enrolling via a course.",
+    "eligibility": "Open to students and professionals of all skill levels, including complete beginners — no prior coding experience required for most programs.",
+    "paid_status": "Internship + Training programs are paid (course fee applies); some standalone internship batches have run for free in the past — check the specific listing on the courses page for current terms.",
+    "how_to_apply": "UNVERIFIED — vaultofcodes.in does not show a separate 'apply' page; enrollment appears to happen by purchasing/joining the relevant course or internship batch from the Courses page, then continuing inside the Classplus app/portal. If a student can't find how to apply for a specific internship, direct them to WhatsApp support to confirm the current process.",
+    "duration": "Historically around 1 month per internship batch (extendable to 2 months, sometimes for an additional fee) — confirm current duration on the specific listing.",
+    "offer_letter_timeline": "UNVERIFIED — not stated publicly. Direct students to WhatsApp support for their specific timeline.",
+    "certificate_timeline": "Certificates (Internship Completion Certificate, AICTE-verified with QR code, plus Training Completion Certificate) are issued after successful completion of the assigned project work and attendance requirements — exact turnaround not publicly stated; confirm via WhatsApp if a student asks.",
+    "page": "https://www.vaultofcodes.in/courses",
+    "apply_page": "https://web.classplusapp.com/login?orgCode=xnigwq"
+  },
+
+  "certificates": {
+    "how_to_download": "Certificates are issued and accessed through the VaultofCodes app / web portal (Classplus) after logging into your account, under your enrolled program.",
+    "verification_process": "Internship Completion Certificates are AICTE-verified and include a QR code for verification. VaultofCodes does not appear to have a separate public certificate-lookup webpage — if a student or third party needs to verify a certificate and the QR code isn't available, direct them to WhatsApp support.",
+    "not_showing_reason": "If a certificate isn't appearing in the app/portal after completing all required work, this needs a support check — direct the student to WhatsApp.",
+    "correction_policy": "UNVERIFIED — not publicly stated. Any name/detail correction on an issued certificate should be verified manually by the support team; direct the student to WhatsApp.",
+    "verification_page": "https://wa.me/919455345519",
+    "dashboard_page": "https://web.classplusapp.com/login?orgCode=xnigwq"
+  },
+
+  "offer_letters": {
+    "where_to_find": "UNVERIFIED — not publicly documented on vaultofcodes.in. Likely issued through the app/portal for internship batches; if a student can't locate theirs, direct them to WhatsApp support.",
+    "not_available_reason": "If an offer letter isn't visible in the portal after being confirmed for an internship batch, this needs a support check — direct the student to WhatsApp.",
+    "name_correction_policy": "Corrections to name or details on an offer letter must be verified manually by the support team — direct the student to WhatsApp.",
+    "page": "https://web.classplusapp.com/login?orgCode=xnigwq"
+  },
+
+  "enrollment": {
+    "how_to_enroll": "Pick a course or training/internship batch from the Courses page, complete the payment, and continue setup inside the VaultofCodes app or web portal (Classplus login).",
+    "access_after_payment": "Access is normally granted through the app/portal right after payment. If payment succeeded but access hasn't appeared, this needs a support check — direct the student to WhatsApp.",
+    "page": "https://www.vaultofcodes.in/courses"
+  },
+
+  "faqs": [
+    {
+      "question": "What kind of live training programs do you offer?",
+      "answer": "VaultofCodes offers live training programs covering programming languages, web development, data science, and more, delivered through hands-on sessions led by expert instructors."
+    },
+    {
+      "question": "How long are the live training programs?",
+      "answer": "Most live training programs run about 6–15 hours in total over roughly one month, with each class lasting 60–90 minutes."
+    },
+    {
+      "question": "Can I get a certificate after completing a program?",
+      "answer": "Yes — you'll receive a certificate of achievement after successfully completing a program, which you can add to your resume."
+    },
+    {
+      "question": "What are the benefits of enrolling in a training/internship program?",
+      "answer": "Benefits include live training, two certificates (Internship Completion and Training Completion), 50GB+ of free study material, and resume building & interview preparation support."
+    },
+    {
+      "question": "Are the programs suitable for beginners?",
+      "answer": "Yes, VaultofCodes programs are designed to work for complete beginners while still offering depth for those with more experience."
+    },
+    {
+      "question": "Is it mandatory to attend live training sessions?",
+      "answer": "No — training sessions support skill development but attendance isn't compulsory."
+    },
+    {
+      "question": "How do I attend classes, submit assignments, and access study material?",
+      "answer": "All of this is done through the VaultofCodes app or the web portal; full instructions are shared in the orientation session once your program starts."
+    }
+  ],
+
+  "support_process": {
+    "escalation_message": "This needs our support team to check your account/details directly. Please reach out to us on WhatsApp and our team will help you from there.",
+    "when_to_escalate": [
+      "payment_query",
+      "refund request",
+      "account-specific problem",
+      "certificate correction or verification without a QR code",
+      "missing or incorrect offer letter",
+      "internship dispute",
+      "enrollment/access issue after payment",
+      "technical problem the bot can't resolve",
+      "explicit request for a human"
+    ]
+  }
+}

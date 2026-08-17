@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>VaultOfCourse — Support Chatbot Demo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================ -->
+  <!-- Mock host page, just so the widget has somewhere to sit       -->
+  <!-- ============================================================ -->
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">◆</span> VaultOfCourse
+    </div>
+    <nav>
+      <a href="#">Courses</a>
+      <a href="#">Internships</a>
+      <a href="#">Certificates</a>
+      <a href="#">About</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <p class="eyebrow">Support Chatbot — Intern Deliverable</p>
+    <h1>Ask the vault.<br>Get pointed the right way.</h1>
+    <p class="lede">
+      This page embeds the VaultOfCourse support widget in the bottom-right
+      corner. Click it to try course, internship, certificate, offer-letter,
+      and navigation questions — or tap one of its suggested prompts.
+    </p>
+  </main>
+
+  <!-- ============================================================ -->
+  <!-- Chat widget                                                    -->
+  <!-- ============================================================ -->
+  <button id="chat-launcher" class="chat-launcher" aria-label="Open support chat">
+    <span class="launcher-icon">🔑</span>
+    <span class="launcher-badge"></span>
+  </button>
+
+  <div id="chat-window" class="chat-window" role="dialog" aria-label="VaultOfCourse support chat">
+    <div class="chat-header">
+      <div class="chat-header-title">
+        <span class="header-mark">◆</span>
+        <div>
+          <div class="header-name">VaultOfCourse Assistant</div>
+          <div class="header-status"><span class="status-dot"></span>Online — first-level support</div>
+        </div>
+      </div>
+      <button id="chat-close" class="chat-close" aria-label="Close chat">✕</button>
+    </div>
+
+    <div id="chat-messages" class="chat-messages"></div>
+
+    <div id="chat-suggestions" class="chat-suggestions"></div>
+
+    <form id="chat-form" class="chat-form">
+      <input id="chat-input" type="text" placeholder="Type your question…" autocomplete="off" />
+      <button type="submit" class="send-btn" aria-label="Send">➤</button>
+    </form>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="kb-engine.js"></script>
+  <script src="chatbot.js"></script>
+</body>
+</html>

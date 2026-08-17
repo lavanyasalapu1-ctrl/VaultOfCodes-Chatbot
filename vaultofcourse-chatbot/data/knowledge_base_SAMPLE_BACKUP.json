@@ -1,0 +1,160 @@
+{
+  "_note": "SAMPLE / PLACEHOLDER DATA. The chatbot is built to answer ONLY from this file. Before going live, replace every value below with real VaultOfCourse content (courses, fees, durations, links, WhatsApp number). Never let the bot invent facts that aren't in here — see README 'Populating real data'.",
+
+  "organization": {
+    "name": "VaultOfCourse",
+    "whatsapp_number": "+91-90000-00000",
+    "whatsapp_link": "https://wa.me/919000000000",
+    "support_email": "support@vaultofcourse.com"
+  },
+
+  "website_pages": {
+    "home": "https://vaultofcourse.com/",
+    "all_courses": "https://vaultofcourse.com/courses",
+    "free_courses": "https://vaultofcourse.com/courses/free",
+    "training_programs": "https://vaultofcourse.com/training",
+    "internships": "https://vaultofcourse.com/internships",
+    "internship_application": "https://vaultofcourse.com/internships/apply",
+    "workshops": "https://vaultofcourse.com/workshops",
+    "certificates": "https://vaultofcourse.com/certificates",
+    "certificate_verification": "https://vaultofcourse.com/verify-certificate",
+    "offer_letters": "https://vaultofcourse.com/offer-letter",
+    "student_dashboard": "https://vaultofcourse.com/dashboard",
+    "enrollment": "https://vaultofcourse.com/enroll",
+    "faq": "https://vaultofcourse.com/faq",
+    "contact": "https://vaultofcourse.com/contact"
+  },
+
+  "courses": [
+    {
+      "id": "ethical-hacking-101",
+      "name": "Ethical Hacking Fundamentals",
+      "category": "Cybersecurity",
+      "duration": "6 weeks",
+      "mode": "Recorded, self-paced with weekly live doubt-clearing sessions",
+      "fee": "₹4,999",
+      "certificate": true,
+      "summary": "Covers footprinting, scanning, system hacking, web app attacks, and basic penetration-testing tools in a hands-on lab environment.",
+      "page": "https://vaultofcourse.com/courses/ethical-hacking-101"
+    },
+    {
+      "id": "python-for-beginners",
+      "name": "Python for Beginners",
+      "category": "Programming",
+      "duration": "4 weeks",
+      "mode": "Recorded, self-paced",
+      "fee": "₹1,999",
+      "certificate": true,
+      "summary": "Introduces Python syntax, data structures, functions, and small projects for absolute beginners.",
+      "page": "https://vaultofcourse.com/courses/python-for-beginners"
+    },
+    {
+      "id": "data-analytics-with-excel",
+      "name": "Data Analytics with Excel",
+      "category": "Data",
+      "duration": "3 weeks",
+      "mode": "Recorded, self-paced",
+      "fee": "₹1,499",
+      "certificate": true,
+      "summary": "Covers formulas, pivot tables, dashboards, and basic data storytelling in Excel.",
+      "page": "https://vaultofcourse.com/courses/data-analytics-excel"
+    },
+    {
+      "id": "digital-marketing-basics",
+      "name": "Digital Marketing Basics",
+      "category": "Marketing",
+      "duration": "4 weeks",
+      "mode": "Recorded, self-paced",
+      "fee": "Free",
+      "certificate": true,
+      "summary": "Covers SEO, social media marketing, and basic ad campaigns for beginners.",
+      "page": "https://vaultofcourse.com/courses/digital-marketing-basics"
+    }
+  ],
+
+  "training_programs": [
+    {
+      "id": "full-stack-training",
+      "name": "Full-Stack Web Development Training",
+      "duration": "12 weeks",
+      "mode": "Live + recorded",
+      "fee": "₹9,999",
+      "includes": "Live mentorship, projects, resume review, mock interviews",
+      "page": "https://vaultofcourse.com/training/full-stack"
+    }
+  ],
+
+  "workshops": [
+    {
+      "id": "resume-building-workshop",
+      "name": "Resume Building Workshop",
+      "duration": "1 day",
+      "fee": "Free",
+      "page": "https://vaultofcourse.com/workshops/resume-building"
+    }
+  ],
+
+  "internships": {
+    "overview": "VaultOfCourse offers remote internships of 4-8 weeks across Web Development, Data Analytics, Digital Marketing, and Cybersecurity tracks.",
+    "eligibility": "Open to students and freshers who have completed or are currently enrolled in a related VaultOfCourse course or have equivalent basic knowledge.",
+    "paid_status": "Internships are unpaid, but include a certificate, letter of recommendation (on satisfactory performance), and project experience.",
+    "how_to_apply": "Apply from the internship page by filling the application form and submitting any requested course/portfolio links.",
+    "duration": "4 to 8 weeks depending on the track, mentioned on each internship listing.",
+    "offer_letter_timeline": "Offer letters are emailed within 3-5 working days of selection to the registered email ID.",
+    "certificate_timeline": "Internship certificates are issued within 7 working days of successfully completing all assigned tasks.",
+    "page": "https://vaultofcourse.com/internships",
+    "apply_page": "https://vaultofcourse.com/internships/apply"
+  },
+
+  "certificates": {
+    "how_to_download": "Log in to the student dashboard, go to 'My Certificates', and click download next to the completed course/internship.",
+    "verification_process": "Anyone can verify a certificate using the certificate ID and the recipient's name on the certificate verification page.",
+    "not_showing_reason": "Certificates usually appear within 24-48 hours after a course/internship is marked complete. If it still isn't visible after that, this needs a support check.",
+    "correction_policy": "Name or detail corrections on an issued certificate must be verified manually by the support team before reissue.",
+    "verification_page": "https://vaultofcourse.com/verify-certificate",
+    "dashboard_page": "https://vaultofcourse.com/dashboard"
+  },
+
+  "offer_letters": {
+    "where_to_find": "Offer letters are sent to the registered email and also available for download from the student dashboard under 'My Internship'.",
+    "not_available_reason": "If an offer letter isn't visible yet, it may still be within the 3-5 working day processing window after selection.",
+    "name_correction_policy": "Corrections to the name or details on an offer letter must be verified manually by the support team before a corrected copy is issued.",
+    "page": "https://vaultofcourse.com/offer-letter"
+  },
+
+  "enrollment": {
+    "how_to_enroll": "Choose a course, click 'Enroll Now', complete payment (or free registration for free courses), and access begins immediately in the student dashboard.",
+    "access_after_payment": "Access is usually granted instantly after successful payment. If payment succeeded but access hasn't appeared after some time, this needs a support check.",
+    "page": "https://vaultofcourse.com/enroll"
+  },
+
+  "faqs": [
+    {
+      "question": "Do courses include a certificate?",
+      "answer": "Yes, all VaultOfCourse courses and training programs include a certificate of completion once you finish the required modules."
+    },
+    {
+      "question": "Are the courses live or recorded?",
+      "answer": "Most courses are recorded and self-paced; a few training programs also include live mentorship sessions. Each course page states its mode clearly."
+    },
+    {
+      "question": "How do I access my course after enrolling?",
+      "answer": "Once enrolled, your course appears under 'My Courses' in the student dashboard, where you can start learning immediately."
+    }
+  ],
+
+  "support_process": {
+    "escalation_message": "This needs our support team to check your account/details directly. Please reach out to us on WhatsApp and our team will help you from there.",
+    "when_to_escalate": [
+      "payment_query",
+      "refund request",
+      "account-specific problem",
+      "certificate correction",
+      "missing or incorrect offer letter",
+      "internship dispute",
+      "enrollment/access issue after payment",
+      "technical problem the bot can't resolve",
+      "explicit request for a human"
+    ]
+  }
+}

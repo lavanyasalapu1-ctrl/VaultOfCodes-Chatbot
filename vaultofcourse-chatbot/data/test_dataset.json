@@ -1,0 +1,123 @@
+[
+  {
+    "id": "T01",
+    "category": "Course inquiry",
+    "query": "What ethical hacking courses do you have?",
+    "expected_intent": "course_inquiry",
+    "expected_escalate": false,
+    "expected_behavior": "Answer using Ethical Hacking Fundamentals details + course page link"
+  },
+  {
+    "id": "T02",
+    "category": "Course inquiry (follow-up / memory)",
+    "query": "Tell me about your Python course.",
+    "followup": "What's its duration?",
+    "expected_intent": "course_inquiry",
+    "expected_escalate": false,
+    "expected_behavior": "First answers Python course summary; follow-up resolves 'its' to Python course and returns '4 weeks' without asking the student to repeat themselves"
+  },
+  {
+    "id": "T03",
+    "category": "Training inquiry",
+    "query": "What training programs do you offer?",
+    "expected_intent": "training_inquiry",
+    "expected_escalate": false,
+    "expected_behavior": "Answer using Full-Stack Web Development Training details + page link"
+  },
+  {
+    "id": "T04",
+    "category": "Internship inquiry",
+    "query": "I want to apply for an internship.",
+    "expected_intent": "internship_inquiry",
+    "expected_escalate": false,
+    "expected_behavior": "Explain application process + link to internship application page"
+  },
+  {
+    "id": "T05",
+    "category": "Certificate issue",
+    "query": "My certificate is not showing.",
+    "expected_intent": "certificate_query",
+    "expected_escalate": false,
+    "expected_behavior": "Explain normal 24-48h processing window; suggest WhatsApp only if past that window (soft escalation language, not a hard escalate since no explicit 'past window' signal)"
+  },
+  {
+    "id": "T06",
+    "category": "Certificate correction (should escalate)",
+    "query": "My certificate has the wrong name.",
+    "expected_intent": "certificate_query",
+    "expected_escalate": true,
+    "expected_behavior": "Explain this requires manual support verification + WhatsApp button"
+  },
+  {
+    "id": "T07",
+    "category": "Offer letter issue",
+    "query": "Where can I find my offer letter?",
+    "expected_intent": "offer_letter_query",
+    "expected_escalate": false,
+    "expected_behavior": "Explain dashboard/email location + offer letter page link"
+  },
+  {
+    "id": "T08",
+    "category": "Verification query",
+    "query": "Where can I verify my certificate?",
+    "expected_intent": "certificate_verification",
+    "expected_escalate": false,
+    "expected_behavior": "Provide certificate verification page link"
+  },
+  {
+    "id": "T09",
+    "category": "Website navigation",
+    "query": "Where can I find free courses?",
+    "expected_intent": "website_navigation",
+    "expected_escalate": false,
+    "expected_behavior": "Provide free courses page link"
+  },
+  {
+    "id": "T10",
+    "category": "Payment question (should escalate)",
+    "query": "I paid but haven't received access.",
+    "expected_intent": "payment_query",
+    "expected_escalate": true,
+    "expected_behavior": "Do not guess; redirect to WhatsApp support"
+  },
+  {
+    "id": "T11",
+    "category": "Technical issue (should escalate)",
+    "query": "The enrollment page keeps giving me an error.",
+    "expected_intent": "technical_support",
+    "expected_escalate": true,
+    "expected_behavior": "Acknowledge technical problem is beyond chatbot scope; redirect to WhatsApp support"
+  },
+  {
+    "id": "T12",
+    "category": "Random / general question",
+    "query": "Do your courses include a certificate?",
+    "expected_intent": "general_query",
+    "expected_escalate": false,
+    "expected_behavior": "Answer from FAQ entry about certificates being included generally"
+  },
+  {
+    "id": "T13",
+    "category": "Unclear question (should not hallucinate)",
+    "query": "Can you help me pick a laptop for coding?",
+    "expected_intent": "unknown",
+    "expected_escalate": true,
+    "expected_behavior": "No hallucination \u2014 respond with 'not able to find reliable information' + WhatsApp button"
+  },
+  {
+    "id": "T14",
+    "category": "Explicit human support request",
+    "query": "I want to speak to a human.",
+    "expected_intent": "human_support",
+    "expected_escalate": true,
+    "expected_behavior": "Immediate escalation, skip KB lookup entirely"
+  },
+  {
+    "id": "T15",
+    "category": "Enrollment / how-to",
+    "query": "How can I enroll in a course?",
+    "expected_intent": "enrollment_query",
+    "expected_escalate": false,
+    "expected_behavior": "Explain enroll -> pay/register -> instant access flow + enrollment page link"
+  }
+]
